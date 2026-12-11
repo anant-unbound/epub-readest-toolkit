@@ -49,4 +49,4 @@ Modular, test-backed Python automation toolchain powered by [`epub_core.py`](./e
 ## Notes
 
 - External binaries such as W3C EPUBCheck (epubcheck.jar) and Real-ESRGAN are not bundled in this public repository.
-- Run the unit and contract test suites with pytest tests/.
+- Run the unit and contract test suites with pytest tests/..
